@@ -1,9 +1,9 @@
 Welcome to the `wal` wiki!
 
-- **[Installation](https://github.com/dylanaraps/pywal/wiki/Installation)**
-- **[Getting started](https://github.com/dylanaraps/pywal/wiki/Getting-Started)**
-- **[Customization](https://github.com/dylanaraps/wal.py/wiki/Customization)**
-- **[User Template Files](https://github.com/dylanaraps/pywal/wiki/User-Template-Files)**
-- **[Plugins](https://github.com/dylanaraps/wal.py/wiki/Plugins)**
-- **[What's different in pywal?](https://github.com/dylanaraps/pywal/wiki/What's-different-in-pywal%3F)**
-- **[Using `pywal` as a module](https://github.com/dylanaraps/pywal/wiki/Using-`pywal`-as-a-module)**
+- **[Installation](https://github.com/eylles/pywal16/wiki/Installation)**
+- **[Getting started](https://github.com/eylles/pywal16/wiki/Getting-Started)**
+- **[Customization](https://github.com/eylles/pywal16/wiki/Customization)**
+- **[User Template Files](https://github.com/eylles/pywal16/wiki/User-Template-Files)**
+- **[Plugins](https://github.com/eylles/pywal16/wiki/Plugins)**
+- **[What's different in pywal?](https://github.com/eylles/pywal16/wiki/What's-different-in-pywal%3F)**
+- **[Using `pywal` as a module](https://github.com/eylles/pywal16/wiki/Using-`pywal`-as-a-module)**
