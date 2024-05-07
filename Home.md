@@ -7,3 +7,4 @@ Welcome to the `wal` wiki!
 - **[Plugins](https://github.com/eylles/pywal16/wiki/Plugins)**
 - **[What's different in pywal?](https://github.com/eylles/pywal16/wiki/What's-different-in-pywal%3F)**
 - **[Using `pywal` as a module](https://github.com/eylles/pywal16/wiki/Using-`pywal`-as-a-module)**
+- **[Fixing Imagemagick-7-policy](https://github.com/eylles/pywal16/wiki/Imagemagick-7-policy)**
