@@ -55,28 +55,54 @@ If your terminal's background color is now red, your terminal should work with `
 
 ### Pip install
 
-**System-wide install (*`sudo`*)**
+**System-wide install (*`sudo`*)**  - not reccomended!!!
 
 ```sh
-pip3 install pywal
+pip3 install pywal16
 ```
 
 **User install (*No `sudo`*)**
 
+**old way**
 ```sh
-pip3 install --user pywal
+pip3 install --user pywal16
 
 # Add local 'pip' to PATH:
 # (In your .bashrc, .zshrc etc)
 export PATH="${PATH}:${HOME}/.local/bin/"
 ```
 
+**new way** as per PEP668
+
+with pipx
+```sh
+# install pipx from your package manager
+# example for debian based distros
+sudo apt install pipx
+# install with pipx
+pipx install pywal16
+```
+
+with venv
+```sh
+# install the venv module from your package manager
+# example for debian based distros
+sudo apt install python3-venv
+# create a virtual environment
+python3 -m venv ~/.local/lib/python
+# Add the venv after your path
+# (In your .bashrc, .zshrc etc)
+. ~/.local/lib/python/bin/activate
+# finally install as always
+pip3 install pywal16
+```
+
 
 ### Manual/Git install
 
 ```sh
-git clone https://github.com/dylanaraps/pywal
-cd pywal
+git clone https://github.com/eylles/pywal16
+cd pywal16
 pip3 install --user .
 
 # Add local 'pip' to PATH:
@@ -87,21 +113,7 @@ export PATH="${PATH}:${HOME}/.local/bin/"
 
 ### OS/Distro Packages
 
-#### <a name="arch-linux"></a> Arch Linux
-
-`pywal` is available in the Arch Linux repos as `python-pywal`.
-
-#### <a name="nixpkgs-nixos"></a> Nixpkgs/NixOS
-
-`pywal` is availalble in Nixpkgs as `pywal`
-
-#### <a name="void-linux"></a> Void Linux
-
-`pywal` is availalble in the main Void Linux repo as `pywal`
-
-#### <a name="source-mage-gnu-linux"></a> Source Mage GNU/Linux
-
-`pywal` is available in test grimoire as `pywal`
+[![Packaging status](https://repology.org/badge/vertical-allrepos/pywal16.svg)](https://repology.org/project/pywal16/versions)
 
 ## Backends
 
