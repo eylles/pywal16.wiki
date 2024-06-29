@@ -57,6 +57,13 @@ Another customization example is a custom script I've created called `wal-set` \
     - [lightdm](#lightdm)
     - [gnuplot](#gnuplot)
 - **[Extras](#Extras)**
+    - [pywal extra](#pywal-extras)
+    - [wal-choose](#wal-choose)
+    - [pywal16-libadwaita](#pywal16-libadwaita)
+    - [adw-gtk2-colorizer](#adw-gtk2-colorizer)
+    - [steam-adwaita](#steam-adwaita)
+
+
 
 ## Applications
 
@@ -773,8 +780,32 @@ https://github.com/GideonWolfe/Gnuplot-Pywal
 
 
 ## Extras
-### [pywal extras](https://github.com/eylles/pywal-extra)
+### pywal-extras
 
 repo with handy extras, scripts, functions and one liners.
 
 https://github.com/eylles/pywal-extra
+
+### wal-choose
+
+terminal based wallpaper chooser built on top of fzf and ueberzug
+
+https://github.com/eylles/wal-choose
+
+### pywal16-libadwaita
+
+theme gtk and qt with pywal in the adwaita style
+
+https://github.com/eylles/pywal16-libadwaita
+
+### adw-gtk2-colorizer
+
+colorizing gtk2 for adw-gtk3
+
+https://github.com/eylles/adw-gtk2-colorizer
+
+### steam-adwaita
+
+color theme generation for adw-steam-gtk, just build your theme with the gradience theme builder from pywal16-libadwaita and then apply with adwaita-for-steam
+
+https://github.com/eylles/steam-adwaita-gradience
