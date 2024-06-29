@@ -54,7 +54,7 @@ options:
   -p "theme_name"       permanently save theme to
                         $XDG_CONFIG_HOME/wal/colorschemes with the specified
                         name
-  -q                    Quiet mode, don't print anything.
+  -q                    Quiet mode, don\'t print anything.
   -r                    'wal -r' is deprecated: Use (cat
                         ~/.cache/wal/sequences &) instead.
   -R                    Restore previous colorscheme.
