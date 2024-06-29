@@ -56,6 +56,7 @@ Another customization example is a custom script I've created called `wal-set` \
     - [tabbed](#tabbed)
     - [lightdm](#lightdm)
     - [gnuplot](#gnuplot)
+- **[Extras](#Extras)**
 
 ## Applications
 
@@ -768,3 +769,12 @@ https://github.com/Paul-Houser/slickgreeter-pywal
 You can use `Gnuplot-Pywal` to theme Gnuplot using the colors from `wal`.
 
 https://github.com/GideonWolfe/Gnuplot-Pywal
+
+
+
+## Extras
+### [pywal extras](https://github.com/eylles/pywal-extra)
+
+repo with handy extras, scripts, functions and one liners.
+
+https://github.com/eylles/pywal-extra
