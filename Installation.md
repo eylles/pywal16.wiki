@@ -110,6 +110,34 @@ pip3 install --user .
 export PATH="${PATH}:${HOME}/.local/bin/"
 ```
 
+### Note 
+
+none of these installations will provide the backends or binaries like imagemagick, however for python based backends you can append the desired backend name to your pip call, for example:
+
+    pip install "pywal16[colorthief]"
+
+for all python based backends we have the `all` shortcut:
+
+    pip install "pywal16[all]"
+
+Same story when you install from source or when checking out a branch for development:
+
+No dependencies, MUST provided native executables:
+
+    python -m pip install -e .
+
+Install colorthief backend along:
+
+    python -m pip install -e ".[colorthief]"
+
+Install all python based backends:
+
+    python -m pip install -e ".[all]"
+
+
+
+
+
 
 ### OS/Distro Packages
 
