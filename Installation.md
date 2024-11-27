@@ -79,6 +79,7 @@ with pipx
 # install pipx from your package manager
 # example for debian based distros
 sudo apt install pipx
+
 # install with pipx
 pipx install pywal16
 ```
@@ -88,11 +89,14 @@ with venv
 # install the venv module from your package manager
 # example for debian based distros
 sudo apt install python3-venv
+
 # create a virtual environment
 python3 -m venv ~/.local/lib/python
+
 # Add the venv after your path
 # (In your .bashrc, .zshrc etc)
 . ~/.local/lib/python/bin/activate
+
 # finally install as always
 pip3 install pywal16
 ```
