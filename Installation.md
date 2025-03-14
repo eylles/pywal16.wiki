@@ -6,6 +6,7 @@
 - **[Installation](#installation)**
     - [Pip install](#pip-install)
     - [Manual/Git install](#manualgit-install)
+    - [Manual/Git branch test](#manualgit-branch-test)
     - [OS/Distro Packages](#osdistro-packages)
         - [Arch Linux](#arch-linux)
         - [Nixpkgs/NixOS](#nixpkgs-nixos)
@@ -113,6 +114,32 @@ pip3 install --user .
 # (In your .bashrc, .zshrc etc)
 export PATH="${PATH}:${HOME}/.local/bin/"
 ```
+
+### Manual/Git branch test
+
+you can test different branches of pywal by either cloning the repo and fetching the branch to do a manual install, or clone the branch directly then do a manual install if you have not done a clone of the repo previously.
+
+Clone and fetch:
+```sh
+git clone https://github.com/eylles/pywal16
+cd pywal16
+git fetch <branch>:<destination> # destination should be same name as remote branch
+git switch <branch> # checkout may not have an easy time finding the branch
+pip3 install --user .
+```
+
+Branch clone:
+```sh
+git clone -b <branch> https://github.com/eylles/pywal16
+cd pywal16
+pip3 install --user .
+```
+
+Remember to DO replace the text and the angle brackets `<>` (chevrons) surronding it with the branch name, so for example a branch clone of the branch `shade_16-ref` would be like this:
+```sh
+git clone -b shade_16-ref https://github.com/eylles/pywal16
+```
+
 
 ### Note 
 
