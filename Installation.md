@@ -8,10 +8,7 @@
     - [Manual/Git install](#manualgit-install)
     - [Manual/Git branch test](#manualgit-branch-test)
     - [OS/Distro Packages](#osdistro-packages)
-        - [Arch Linux](#arch-linux)
-        - [Nixpkgs/NixOS](#nixpkgs-nixos)
-        - [Void Linux](#void-linux)
-        - [Source Mage GNU/Linux](#source-mage-gnu-linux)
+
 
 ## Requirements
 
@@ -171,6 +168,8 @@ Install all python based backends:
 
 
 ### OS/Distro Packages
+
+is your distro not on the following list? Don't worry, you can create a package, yes you who is reading this, if you like pywal16 and your distro enough you can do it, i believe in you :)
 
 [![Packaging status](https://repology.org/badge/vertical-allrepos/pywal16.svg)](https://repology.org/project/pywal16/versions)
 
